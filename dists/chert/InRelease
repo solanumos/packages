@@ -1,0 +1,21 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: chert
+Components: main
+Date: Thu, 24 Dec 2026 13:49:59 +0000
+Description: Solanum's packages
+Label: Solanum
+Origin: Solanum
+Suite: chert
+SHA256:
+ fa1d4ba85c2b369e1b38da760463267f0bea2e9df1c19b7a835a50c226c403d2            92032 main/binary-amd64/Packages
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYKADkWIQRyAkMxhyNUML9XNcfk9eNyHP1mIQUCay07uxsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQ5PXjchz9ZiEdcAD/fT7c4XCiXGqPG/PN27J2
+HVDsheKgwsGZQuMbwl0KULEBAPrb3AwTC4zhYrtMILE4jQ+yC+d7DkYX3pXrR+dd
+ExQD
+=9PDf
+-----END PGP SIGNATURE-----

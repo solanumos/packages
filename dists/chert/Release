@@ -1,0 +1,10 @@
+Architectures: amd64
+Codename: chert
+Components: main
+Date: Thu, 24 Dec 2026 13:49:59 +0000
+Description: Solanum's packages
+Label: Solanum
+Origin: Solanum
+Suite: chert
+SHA256:
+ fa1d4ba85c2b369e1b38da760463267f0bea2e9df1c19b7a835a50c226c403d2            92032 main/binary-amd64/Packages
